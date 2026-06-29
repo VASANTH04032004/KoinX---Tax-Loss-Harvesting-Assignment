@@ -12,6 +12,14 @@ A responsive React application that helps users optimise their tax liability by 
 ### Default View — Pre & After Harvesting Cards
 ![Default View]<img width="1920" height="1080" alt="Screenshot 2026-06-29 124251" src="https://github.com/user-attachments/assets/9770d636-c8e1-4773-b90f-cec804436997" />
 
+### Holdings Selected — Real-time Update
+![After Selection]<img width="1920" height="1080" alt="Screenshot 2026-06-29 130232" src="https://github.com/user-attachments/assets/0f7a9c85-0966-4f74-ab70-5b4ae092e8f6" />
+
+
+
+### Mobile View
+![Mobile]<img width="640" height="1386" alt="WhatsApp Image 2026-06-29 at 12 57 35 PM" src="https://github.com/user-attachments/assets/d75c374f-1094-415d-b028-8acac9c9c273" />
+
 
 ---
 
@@ -80,7 +88,7 @@ src/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/your-username/tax-loss-harvesting.git
+git clone https://github.com/VASANTH04032004/KoinX---Tax-Loss-Harvesting-Assignment.git
 
 # 2. Move into the project directory
 cd tax-loss-harvesting
@@ -91,8 +99,6 @@ npm install
 # 4. Start the development server
 npm run dev
 ```
-
-The app will be available at **http://localhost:5173**
 
 ### Build for Production
 
