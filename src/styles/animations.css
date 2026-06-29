@@ -1,0 +1,64 @@
+@keyframes checkboxPop {
+  0% { transform: scale(1); }
+  30% { transform: scale(0.85); }
+  70% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+@keyframes ripple {
+  from { transform: scale(0); opacity: 0.4; }
+  to   { transform: scale(2.5); opacity: 0; }
+}
+
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(6px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes savingsSlideIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes valueFlash {
+  0%   { background: transparent; }
+  30%  { background: rgba(255, 255, 255, 0.25); border-radius: 4px; }
+  100% { background: transparent; }
+}
+
+@keyframes tooltipFadeIn {
+  from { opacity: 0; transform: translateX(-50%) translateY(4px); } 
+  to   { opacity: 1; transform: translateX(-50%) translateY(0);    }
+}
+
+.animate-checkbox-pop {
+  animation: checkboxPop 200ms ease-out forwards;
+}
+
+.animate-slide-in-right {
+  animation: slideInRight 250ms ease-out 80ms forwards;
+  opacity: 0; /* starts transparent, animated in */
+}
+
+.animate-savings-slide-in {
+  animation: savingsSlideIn 300ms ease-out forwards;
+}
+
+.animate-value-flash {
+  animation: valueFlash 600ms ease-out;
+}
+
+.animate-tooltip-fade-in {
+  animation: tooltipFadeIn 150ms ease-out forwards;
+}
+
+.ripple-effect {
+  position: absolute;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  pointer-events: none;
+  animation: ripple 400ms ease-out forwards;
+  z-index: 10;
+  transform: translate(-50%, -50%);
+}
